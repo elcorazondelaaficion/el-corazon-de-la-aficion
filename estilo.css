@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#062a6b;color:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 0 4px;position:sticky;top:0;background:#062a6b;z-index:10}
+nav a{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px}
+nav a.activo{background:#fff;color:#062a6b}
+header{text-align:center;padding:20px 0 8px}header img{width:min(340px,80vw);border-radius:18px}
+h1{font-size:2rem;margin:18px 0 6px}.sub{opacity:.92;font-size:1.1rem}
+.card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;margin:18px 0}
+a.btn{display:inline-block;background:#fff;color:#062a6b;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;margin:6px 6px 0 0}
+a{color:#bcd7ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.stat{background:rgba(255,255,255,.12);border-radius:14px;padding:16px;text-align:center}.stat b{font-size:1.8rem;display:block}
+button{background:#ffd400;border:0;font-weight:700;padding:12px 18px;border-radius:999px;cursor:pointer;font-size:1rem}
+small{opacity:.85}ul{line-height:1.9}figure{margin:14px 0}figure img{width:100%;border-radius:14px}
+figcaption{opacity:.9;font-size:.92rem;margin-top:6px}.cronica p{line-height:1.65}
+footer{text-align:center;opacity:.9;margin-top:28px}
